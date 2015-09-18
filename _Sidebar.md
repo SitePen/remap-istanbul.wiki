@@ -1,3 +1,5 @@
+[Home](Home)
+
 [Getting Started](Getting-Started)
 
 [Using the CLI](Using-the-CLI)
