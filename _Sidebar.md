@@ -1,9 +1,9 @@
 [Getting Started](Getting-Started.md)
 
-[Using the CLI](CLI.md)
+[Using the CLI](CLI)
 
-[Using via JavaScript](JavaScript.md)
+[Using via JavaScript](JavaScript)
 
-[Using Grunt](Grunt.md)
+[Using Grunt](Grunt)
 
-[Using Gulp](Gulp.md)
+[Using Gulp](Gulp)
