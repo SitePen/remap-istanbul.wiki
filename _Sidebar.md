@@ -1,9 +1,9 @@
 [Getting Started](Getting-Started)
 
-[Using the CLI](CLI)
+[Using the CLI](Using-the-CLI)
 
-[Using via JavaScript](JavaScript)
+[Using via JavaScript](Using-via-JavaScript)
 
-[Using Grunt](Grunt)
+[Using Grunt](Using-Grunt)
 
-[Using Gulp](Gulp)
+[Using Gulp](Using-Gulp)
