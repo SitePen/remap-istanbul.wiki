@@ -1,4 +1,4 @@
-[Getting Started](Getting-Started.md)
+[Getting Started](Getting-Started)
 
 [Using the CLI](CLI.md)
 
