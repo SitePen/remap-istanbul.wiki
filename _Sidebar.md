@@ -2,9 +2,13 @@
 
 [Getting Started](Getting-Started)
 
+---
+
 [Intern How To](Intern-How-To)
 
-[Karma](Karma-How-To)
+[Karma How To](Karma-How-To)
+
+---
 
 [Using the CLI](Using-the-CLI)
 

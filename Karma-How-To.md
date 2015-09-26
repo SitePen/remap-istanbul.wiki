@@ -1,13 +1,11 @@
-# Karama - How To
-
-This page answers the question of how to utilize `remap-istanbul` with [Karam](https://karma-runner.github.io/).
+This page answers the question of how to utilize `remap-istanbul` with [Karma](https://karma-runner.github.io/).
 
 ## Installation
 
-Your project will need `karama`, `karma-coverage` and `remap-istanbul` as development dependencies, so from the root path of your project:
+Your project will need `karma`, `karma-coverage` and `remap-istanbul` as development dependencies, so from the root path of your project:
 
 ```sh
-$ npm install karama karama-coverage remap-istanbul --save-dev
+$ npm install karma karma-coverage remap-istanbul --save-dev
 ```
 
 ## Configuration

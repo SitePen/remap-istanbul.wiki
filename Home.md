@@ -14,7 +14,7 @@ In addition, for Intern, there is a reporter that allows you to output the JSON 
 There are several *How To* guides available as well:
 
  - [Intern How To](Intern-How-To)
- - Karma
+ - [Karma How To](Karma-How-To)
 
 ## Support
 

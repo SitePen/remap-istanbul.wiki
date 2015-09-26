@@ -1,5 +1,3 @@
-# Intern - How To
-
 This page answers the question of how to utilize `remap-istanbul` with [Intern](https://theintern.github.io/).
 
 ## Installation
