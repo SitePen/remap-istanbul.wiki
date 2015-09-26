@@ -1,5 +1,3 @@
-# Welcome to `remap-istanbul`
-
 This package is designed to make it possible to take coverage information from Istanbul combined with Source Map files to remap the coverage information to the original source locations.  It also then allows you to instruct Istanbul to output several of its reports in
 
 There are several ways of utilizing `remap-istanbul`:
