@@ -2,10 +2,10 @@ This package is designed to make it possible to take coverage information from I
 
 There are several ways of utilizing `remap-istanbul`:
 
- - Command Line Interface
- - JavaScript Modules
- - Grunt
- - Gulp
+ - [Command Line Interface](Using-the-CLI)
+ - [JavaScript Modules](Using-via-JavaScript)
+ - [Grunt](Using-Grunt)
+ - [Gulp](Using-Gulp)
 
 In addition, for Intern, there is a reporter that allows you to output the JSON coverage information that is used as input for `remap-istanbul`.
 
